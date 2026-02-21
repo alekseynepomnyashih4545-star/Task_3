@@ -15,14 +15,12 @@ import java.time.Duration;
 
 public class RegistrationTest {
     private WebDriver driver;
-    private MainPage mainPage;
 
     @BeforeEach
     public void setUp() {
         String browserName = System.getProperty("browser", "yandex");
         driver = DriverFactory.getDriver(browserName);
         driver.get("https://stellarburgers.education-services.ru/");
-        mainPage = new MainPage(driver);
     }
 
     @Test
